@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Expense Tracker</h1>
+
+    <div class="summary">
+      <div class="box">
+        <h3>Income</h3>
+        <p id="total-income" class="green">₹0.00</p>
+      </div>
+      <div class="box">
+        <h3>Expenses</h3>
+        <p id="total-expense" class="red">₹0.00</p>
+      </div>
+      <div class="box">
+        <h3>Balance</h3>
+        <p id="balance">₹0.00</p>
+      </div>
+    </div>
+
+    <h2>Add Transaction</h2>
+    <form id="transaction-form">
+  <p>Description</p>
+  <input type="text" id="description" aria-label="Description" placeholder="e.g. Groceries" required>
+
+  <p>Amount (₹)</p>
+  <input type="number" id="amount" aria-label="Amount" min="0.01" step="0.01" required>
+
+  <p>Type</p>
+  <select id="type" aria-label="Type">
+    <option value="expense">Expense</option>
+    <option value="income">Income</option>
+  </select>
+
+  <p>Category</p>
+  <select id="category" aria-label="Category"></select>
+
+  <button type="submit">Add Transaction</button>
+</form>
+    <h2>Transaction History</h2>
+    <p id="empty-message">No transactions yet.</p>
+    <ul id="transaction-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
